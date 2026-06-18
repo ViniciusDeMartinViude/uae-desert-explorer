@@ -1,0 +1,8 @@
+# Treat PDFs as binary so Git never rewrites their line endings
+*.pdf binary
+
+# Normalise text file line endings to LF in the repo
+*.py   text eol=lf
+*.md   text eol=lf
+*.yml  text eol=lf
+*.txt  text eol=lf

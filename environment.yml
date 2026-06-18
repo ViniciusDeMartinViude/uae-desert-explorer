@@ -1,0 +1,9 @@
+name: uae-desert-game
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - rich>=13.0
